@@ -1,9 +1,9 @@
 {
   "username": "ayaan0060",
-  "updated_at": "2026-11-29",
-  "total": 143,
-  "current_streak": 39,
-  "longest_streak": 39,
+  "updated_at": "2026-11-30",
+  "total": 145,
+  "current_streak": 40,
+  "longest_streak": 40,
   "best_day": {
     "date": "2026-10-07",
     "count": 16,
@@ -22,7 +22,7 @@
     "2026-08": 0,
     "2026-09": 0,
     "2026-10": 54,
-    "2026-11": 57
+    "2026-11": 59
   },
   "days": [
     {
@@ -1847,6 +1847,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 2,
+      "level": 2
+    },
+    {
+      "date": "2026-11-30",
       "count": 1,
       "level": 1
     }
